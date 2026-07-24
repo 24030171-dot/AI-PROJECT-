@@ -1,0 +1,8 @@
+ipykernel
+langchain_communitypip
+sentence_transformerspip
+langchain_huggingface
+faiss-cpu
+langchain-ollama
+streamlit
+pypdf
